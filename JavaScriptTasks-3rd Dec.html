@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javascript tasks Day 6</title>
+</head>
+<body>
+    <u>1.Create an array of 5 student names.</u><br><br>
+    <script>
+        const studnames=["Pavya","Dhivya","Shudarshini","Aadarshini","Priya"];
+        document.write(studnames);
+    </script><br><br><hr>
+
+    <u>2.Add a new student name to the array using push().</u><br><br>
+    <script>
+        const stud=["Pavya","Dhivya","Shudarshini","Aadarshini","Priya"];
+        stud.push("Darshini");
+        document.write(stud);
+    </script><br><br><hr>
+
+    <u>3.Remove the last student using pop().</u><br><br>
+    <script>
+        const stud1=["Pavya","Dhivya","Shudarshini","Aadarshini","Priya"];
+        stud1.pop();
+        document.write(stud1);
+    </script><br><br><hr>
+
+    <u>4.Use map() to convert all names to uppercase.</u><br><br>
+    <script>
+        const stud2 = ["Pavya","Dhivya","Shudarshini","Aadarshini","Priya"];
+        const upperNames = stud2.map(name => name.toUpperCase());
+        document.write(upperNames);
+    </script><br><br><hr>
+
+    <u>5.Use filter() to get students whose names start with "A".</u><br><br>
+    <script>
+        const stud3 = ["Pavya","Dhivya","Shudarshini","Aadarshini","Priya"];
+        const name=stud3.filter(n=>n.startsWith("A"));
+        document.write(name);
+    </script><br><br><hr>
+
+    <u>6.Use forEach() to print each student name.</u><br><br>
+    <script>
+        const stud4 = ["Pavya","Dhivya","Shudarshini","Aadarshini","Priya"];
+        stud2.forEach(function(name){
+        document.write(name + "<br>");
+    });
+    </script><br><br><hr>
+
+    <u>7.Create an object for a book with properties (title, author, price).</u><br><br>
+    <script>
+        const book = {
+            title: "Harry Potter",
+            author: "J.K. Rowling",
+            price: 499
+    };
+        console.log(book);
+        document.write("Title: " + book.title + "<br>");
+        document.write("Author: " + book.author + "<br>");
+        document.write("Price: ₹" + book.price);
+    </script><br><br><hr>
+
+    <u>8.Use Object.keys() to get all book properties.</u><br><br>
+    <script>
+         const book1 = {
+            title: "Harry Potter",
+            author: "J.K. Rowling",
+            price: 499
+    };
+        document.write(Object.keys(book1));
+    </script><br><br><hr>
+
+    <u>9.Use Object.values() to get all book values.</u><br><br>
+    <script>
+         const book2 = {
+            title: "Harry Potter",
+            author: "J.K. Rowling",
+            price: 499
+    };
+        document.write(Object.values(book1));
+    </script><br><br><hr>
+
+    <u>10.Add a new property genre to the book object.</u><br><br>
+    <script>
+    const book3 = {
+        title: "Harry Potter",
+        author: "J.K. Rowling",
+        price: 499
+    };
+
+    // Add new property
+    book3.genre = "Fantasy";
+
+    document.write("Title: " + book3.title + "<br>");
+    document.write("Author: " + book3.author + "<br>");
+    document.write("Price: ₹" + book3.price + "<br>");
+    document.write("Genre: " + book3.genre);
+    </script><br><br><hr>
+
+    <u>11.Use delete to remove price from the book.</u><br><br>
+    <script>
+        const book4 = {
+        title: "Harry Potter",
+        author: "J.K. Rowling",
+        price: 499
+    };
+       delete book4.price;
+       document.write("Title: " + book4.title + "<br>");
+        document.write("Author: " + book4.author + "<br>");
+        document.write("Price: " + book4.price); 
+    </script><br><br><hr>
+
+    <u>12.Merge a publisher object into the book object.</u><br><br>
+    <script>
+        const book5 = {
+        title: "Harry Potter",
+        author: "J.K. Rowling",
+        price: 499
+    };
+       const publisher={
+        publisherName: "Bloomsberry",
+        year:1995
+       }
+       Object.assign(book5,publisher);
+       document.write("Title: " + book5.title + "<br>");
+        document.write("Author: " + book5.author + "<br>");
+        document.write("Price: " + book5.price + "<br>");
+        document.write("Publisher: " + book5.publisherName + "<br>");
+        document.write("Year: " + book5.year);
+    </script><br><br><hr>
+
+    <u>13.Convert the book object into an array of key-value pairs using  Object.entries().</u><br><br>
+    <script>
+        const books={
+        title: "The Alchemist",
+        author: "Paulo Coelho",
+        }
+        document.write(Object.entries(books));
+    </script><br><br>
+
+    <u>14.Create an array of 10 numbers and print only the odd numbers using filter()</u><br><br>
+    <script>
+    const nums = [10, 21, 34, 45, 57, 68, 79, 80, 91, 100];
+
+    const oddNums = nums.filter(n => n % 2 !== 0);
+
+    document.write("Odd numbers: " + oddNums);
+    </script><br><br><hr>
+
+    <u>15.Sort an array of student scores in descending order using sort() </u><br><br>
+    <script>
+     const scores = [78, 92, 85, 66, 99, 73, 88];
+    scores.sort((a, b) => b - a);  // descending
+
+    document.write("Scores in descending order: " + scores);
+    </script>
+</body>
+</html>
